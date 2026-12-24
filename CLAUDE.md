@@ -94,3 +94,5 @@ These are intentionally behind protocols with local placeholders. Do not wire re
 - New feature planning → `planner` agent or `/oh-my-claudecode:plan`
 - Deep Swift/SwiftUI pattern questions → `swift-concurrency-6-2` or `swiftui-patterns` skills
 - Test setup → `swift-protocol-di-testing` skill or `tdd` skill
+
+For any design work, use the design-reference skill first.
